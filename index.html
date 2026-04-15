@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WoningRad - Het Draairad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <button id="uitleg-btn" class="nav-btn top-left">Uitleg</button>
+
+    <div id="wheel-view" class="view active-view">
+      <div id="app">
+        <h1>WoningRad</h1>
+
+        <div class="wheel-wrapper">
+          <div class="wheel-pointer"></div>
+          <div class="wheel-container" id="wheel-container">
+            <svg id="wheel-svg" viewBox="0 0 100 100">
+              <!-- Segments will be injected by JS -->
+            </svg>
+            <div class="wheel-logo">
+              <img src="Assets/Logo/klemLogo.png" alt="Logo" />
+            </div>
+          </div>
+        </div>
+
+        <button id="spin-btn">Spin!</button>
+      </div>
+    </div>
+
+    <!-- Uitleg View -->
+    <section id="uitleg-view" class="view hidden">
+      <div class="uitleg-header">
+        <button id="back-btn" class="nav-btn top-left">Terug</button>
+        <h1>Uitleg van alle Moves</h1>
+      </div>
+      <div id="move-grid" class="move-grid">
+        <!-- Cards will be injected by JS -->
+      </div>
+    </section>
+
+    <!-- Result Modal -->
+    <div class="result-overlay" id="result-overlay">
+      <div class="result-card">
+        <div class="result-image-container">
+          <img id="result-img" src="" alt="Selected Move" />
+        </div>
+        <h2 class="result-name" id="result-name">Move Name</h2>
+        <p class="result-description" id="result-description">
+          Move Description
+        </p>
+        <p class="result-prompt" id="result-prompt">Move Prompt</p>
+        <button class="close-btn" id="close-modal">Draai Opnieuw</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
